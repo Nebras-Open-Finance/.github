@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or start a discussion
+    url: https://github.com/orgs/Nebras-Open-Finance/discussions
+    about: Use Discussions for questions, ideas, feedback, and general conversation. Issues are for bugs and concrete, actionable change requests.
+  - name: Report a security vulnerability
+    url: https://github.com/Nebras-Open-Finance/.github/blob/main/SECURITY.md
+    about: Please report security issues privately by email — do not open a public issue.
