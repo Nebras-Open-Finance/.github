@@ -13,6 +13,7 @@ This organisation hosts experimental and reference material that supports develo
 | [community-standards](https://github.com/Nebras-Open-Finance/community-standards) | Documentation site — TPP Standards, LFI Integration Guide, API specifications, release notes, errata, ecosystem metrics |
 | [api-specs](https://github.com/Nebras-Open-Finance/api-specs) | Canonical OpenAPI specifications (TPP, API Hub, Ozone Connect) |
 | [postman](https://github.com/Nebras-Open-Finance/postman) | Postman collections for working against the published APIs |
+| [agentic-toolkit](https://github.com/Nebras-Open-Finance/agentic-toolkit) | Tooling to help AI agents work with the ecosystem — starting with an Agent Skill that encodes UAE Open Finance architecture, terminology, and source-of-truth locations |
 
 ## Where to start
 
